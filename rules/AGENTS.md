@@ -10,3 +10,9 @@
 - 圆角跟随 `--radius`（1rem），卡片和弹窗用较大圆角，整体风格通透、克制，留白充足。
 - 文案简洁直接，中文界面优先。
 - 主题或组件需要更新时，运行 `npx shadcn@latest add creole12138/design-system-shadcn/base --overwrite`。
+
+## 排版
+
+- 首屏内容从页面顶部自然往下排，不要用 `min-h-screen` 配垂直居中把内容硬撑到屏幕中间，顶部不要留大块空白。
+- 弹窗（Dialog）底部按钮放在 `DialogFooter` 里，靠右对齐，左右边距和弹窗正文一致；主操作用 `primary`，取消或关闭用 `outline` / `ghost`。
+- 卡片、弹窗内部的标题、正文、按钮共用同一套内边距，不要各自缩进。
